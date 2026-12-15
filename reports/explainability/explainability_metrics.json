@@ -1,0 +1,17 @@
+{
+    "model": "Random Forest",
+    "explanation_method": "SHAP TreeExplainer",
+    "global_sample_scope": "Held-out test transaction sample",
+    "local_explanation_scope": "Historical prioritized alerts",
+    "global_sample_size": 500,
+    "transactions_explained": 10,
+    "top_feature": "V14",
+    "top_five_features": [
+        "V14",
+        "V12",
+        "V4",
+        "V3",
+        "V11"
+    ],
+    "interpretation_limitations": "V1-V28 are anonymized PCA components. SHAP explains model behavior, not causal drivers of fraud."
+}

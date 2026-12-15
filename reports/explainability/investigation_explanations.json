@@ -1,0 +1,392 @@
+[
+    {
+        "transaction_id": 154720,
+        "transaction_amount": 0.0,
+        "risk_score": 99.9956,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -10.1275247811671,
+                "shap_value": 0.12116815763178267,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -10.2629840447185,
+                "shap_value": 0.12001292398763314,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -6.86850850672582,
+                "shap_value": 0.07851872144822457,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -8.6557110398096,
+                "shap_value": 0.063862551195088,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 8.43198635177602,
+                "shap_value": 0.054907630319402295,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 154719,
+        "transaction_amount": 0.0,
+        "risk_score": 99.9956,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -10.242859083204,
+                "shap_value": 0.12564992087040966,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -10.6551809118898,
+                "shap_value": 0.11745584714855593,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -7.33437708370839,
+                "shap_value": 0.07868884964093477,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -8.69777741257031,
+                "shap_value": 0.0628920332620347,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 8.11772427554261,
+                "shap_value": 0.05580272444091776,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 76610,
+        "transaction_amount": 7.52,
+        "risk_score": 99.9955,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V12",
+                "feature_value": -8.24589788162945,
+                "shap_value": 0.12365758884431091,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V14",
+                "feature_value": -7.97425052332349,
+                "shap_value": 0.12253633438725994,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -7.86450647898838,
+                "shap_value": 0.0793761930414939,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -12.7600939511044,
+                "shap_value": 0.06447479182021554,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 6.99121396498416,
+                "shap_value": 0.06099318221222307,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 76556,
+        "transaction_amount": 153.46,
+        "risk_score": 99.9955,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -8.10797466085831,
+                "shap_value": 0.11993155005098553,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -8.67967880327782,
+                "shap_value": 0.11813586088042628,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -7.74848004950582,
+                "shap_value": 0.07840758298785033,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -13.7531307979331,
+                "shap_value": 0.06490613541590043,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 6.34833355148109,
+                "shap_value": 0.05766174430272234,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 150663,
+        "transaction_amount": 316.06,
+        "risk_score": 99.9952,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -14.094451660329,
+                "shap_value": 0.11971641256860929,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -17.003289445516,
+                "shap_value": 0.11853518488597073,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -13.3207888671784,
+                "shap_value": 0.07878013601233594,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 7.03111476501099,
+                "shap_value": 0.06234455306812958,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -18.9124938172188,
+                "shap_value": 0.06147385155960657,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 150664,
+        "transaction_amount": 316.06,
+        "risk_score": 99.9952,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -14.094451660329,
+                "shap_value": 0.11971641256860929,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -17.003289445516,
+                "shap_value": 0.11853518488597073,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -13.3207888671784,
+                "shap_value": 0.07878013601233594,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 7.03111476501099,
+                "shap_value": 0.06234455306812958,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -18.9124938172188,
+                "shap_value": 0.06147385155960657,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 42770,
+        "transaction_amount": 118.3,
+        "risk_score": 99.9951,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -13.694873039573,
+                "shap_value": 0.12218387271729268,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -13.0642398936784,
+                "shap_value": 0.11917876824837152,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -12.8056831898117,
+                "shap_value": 0.07823769053616436,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -20.5835927904158,
+                "shap_value": 0.0633582189531944,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 8.92511547634157,
+                "shap_value": 0.05953264601538657,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 42888,
+        "transaction_amount": 37.32,
+        "risk_score": 99.9951,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V14",
+                "feature_value": -11.4706925061593,
+                "shap_value": 0.1225993396132727,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V12",
+                "feature_value": -12.375374654316,
+                "shap_value": 0.11969508440464752,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -13.0740681657723,
+                "shap_value": 0.07518591817334427,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -21.047629901985,
+                "shap_value": 0.06298003462994839,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 8.7862568391843,
+                "shap_value": 0.05903925548052285,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 153824,
+        "transaction_amount": 2.28,
+        "risk_score": 99.9948,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V12",
+                "feature_value": -12.6863075224956,
+                "shap_value": 0.11598572615701733,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V14",
+                "feature_value": -7.38337003956967,
+                "shap_value": 0.09633488766779176,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -18.9132433348732,
+                "shap_value": 0.07041630703266923,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -13.8065681285297,
+                "shap_value": 0.06375135077866759,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 12.1146718424589,
+                "shap_value": 0.06335565305378417,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    },
+    {
+        "transaction_id": 44224,
+        "transaction_amount": 139.9,
+        "risk_score": 99.9946,
+        "risk_level": "Critical",
+        "investigation_priority": "Priority 1",
+        "top_contributing_features": [
+            {
+                "feature": "V12",
+                "feature_value": -9.44531478308794,
+                "shap_value": 0.12125383347838019,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V14",
+                "feature_value": -7.24346097400378,
+                "shap_value": 0.11754604456019499,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V10",
+                "feature_value": -16.6496281595399,
+                "shap_value": 0.07790901043922749,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V17",
+                "feature_value": -18.7506411474674,
+                "shap_value": 0.062311885084043304,
+                "direction": "Increases model fraud score"
+            },
+            {
+                "feature": "V4",
+                "feature_value": 7.81867331002574,
+                "shap_value": 0.056689726395949123,
+                "direction": "Increases model fraud score"
+            }
+        ]
+    }
+]

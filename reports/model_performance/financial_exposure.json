@@ -1,0 +1,10 @@
+{
+    "detected_fraud_transactions": 55,
+    "missed_fraud_transactions": 16,
+    "false_alerts": 7,
+    "detected_fraud_amount": 5761.94,
+    "missed_fraud_amount": 3478.73,
+    "false_alert_amount": 294.16,
+    "total_fraud_amount": 9240.67,
+    "exposure_detection_rate": 62.35413665892191
+}

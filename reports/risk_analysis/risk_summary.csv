@@ -1,0 +1,5 @@
+risk_level,transaction_count,total_transaction_value,average_risk_score,known_fraud_transactions,transaction_percentage
+Critical,390,39963.81,94.9697,380,0.1369
+High,92,16393.14,62.1416,79,0.0323
+Moderate,254,23975.27,17.7256,9,0.0892
+Low,284071,25082257.79,0.088,24,99.7416

@@ -1,0 +1,14 @@
+{
+    "model": "Random Forest",
+    "detection_threshold": 0.42985791061297735,
+    "evaluation_scope": "Historical full-dataset scoring",
+    "total_scored_transactions": 284807,
+    "total_alerts": 482,
+    "critical_risk_transactions": 390,
+    "high_risk_transactions": 92,
+    "moderate_risk_transactions": 254,
+    "low_risk_transactions": 284071,
+    "flagged_transaction_value": 56356.95,
+    "average_risk_score": 0.25367986917456387,
+    "alert_rate": 0.16923741340627163
+}

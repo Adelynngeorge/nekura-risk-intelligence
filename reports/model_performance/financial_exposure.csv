@@ -1,0 +1,2 @@
+detected_fraud_transactions,missed_fraud_transactions,false_alerts,detected_fraud_amount,missed_fraud_amount,false_alert_amount,total_fraud_amount,exposure_detection_rate
+55,16,7,5761.94,3478.73,294.16,9240.67,62.35413665892191

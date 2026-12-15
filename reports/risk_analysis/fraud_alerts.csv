@@ -1,0 +1,483 @@
+transaction_id,transaction_amount,elapsed_hour,actual_class,model_score,risk_score,predicted_class,risk_level,investigation_priority,recommended_action,alert_status
+154720,0.0,28.51972222222222,1,0.9999559166317853,99.9956,1,Critical,Priority 1,Urgent investigation,Review Required
+154719,0.0,28.519166666666667,1,0.9999557901595111,99.9956,1,Critical,Priority 1,Urgent investigation,Review Required
+76610,7.52,15.73611111111111,1,0.9999553035395712,99.9955,1,Critical,Priority 1,Urgent investigation,Review Required
+76556,153.46,15.72888888888889,1,0.999954818216276,99.9955,1,Critical,Priority 1,Urgent investigation,Review Required
+150663,316.06,26.07027777777778,1,0.9999520929785595,99.9952,1,Critical,Priority 1,Urgent investigation,Review Required
+150664,316.06,26.07027777777778,1,0.9999520929785595,99.9952,1,Critical,Priority 1,Urgent investigation,Review Required
+42770,118.3,11.454722222222221,1,0.9999511927778352,99.9951,1,Critical,Priority 1,Urgent investigation,Review Required
+42888,37.32,11.468055555555555,1,0.9999511927778352,99.9951,1,Critical,Priority 1,Urgent investigation,Review Required
+153824,2.28,27.83972222222222,1,0.9999479928814078,99.9948,1,Critical,Priority 1,Urgent investigation,Review Required
+44224,139.9,11.625277777777777,1,0.9999464440333868,99.9946,1,Critical,Priority 1,Urgent investigation,Review Required
+152224,8.64,26.978055555555557,1,0.9999462878387384,99.9946,1,Critical,Priority 1,Urgent investigation,Review Required
+10631,766.36,4.955,1,0.9999462733219783,99.9946,1,Critical,Priority 1,Urgent investigation,Review Required
+151520,1.63,26.563333333333333,1,0.9999443880576315,99.9944,1,Critical,Priority 1,Urgent investigation,Review Required
+12071,1.0,5.814166666666667,1,0.9999413391300712,99.9941,1,Critical,Priority 1,Urgent investigation,Review Required
+11842,1.0,5.647777777777778,1,0.9999411220650859,99.9941,1,Critical,Priority 1,Urgent investigation,Review Required
+11344,1.0,5.489444444444445,1,0.9999408158511404,99.9941,1,Critical,Priority 1,Urgent investigation,Review Required
+42937,59.68,11.473611111111111,1,0.9999371522934267,99.9937,1,Critical,Priority 1,Urgent investigation,Review Required
+143336,252.92,23.690277777777776,1,0.9999367165299247,99.9937,1,Critical,Priority 1,Urgent investigation,Review Required
+143337,252.92,23.690277777777776,1,0.9999367165299247,99.9937,1,Critical,Priority 1,Urgent investigation,Review Required
+150669,188.52,26.072222222222223,1,0.9999353534006429,99.9935,1,Critical,Priority 1,Urgent investigation,Review Required
+150670,188.52,26.072222222222223,1,0.9999353534006429,99.9935,1,Critical,Priority 1,Urgent investigation,Review Required
+144105,1.0,23.851111111111113,1,0.9999348101665296,99.9935,1,Critical,Priority 1,Urgent investigation,Review Required
+150667,78.0,26.072222222222223,1,0.9999341061076763,99.9934,1,Critical,Priority 1,Urgent investigation,Review Required
+150668,78.0,26.072222222222223,1,0.9999341061076763,99.9934,1,Critical,Priority 1,Urgent investigation,Review Required
+42010,112.33,11.366388888888888,1,0.999933217856952,99.9933,1,Critical,Priority 1,Urgent investigation,Review Required
+249829,6.74,42.94416666666667,1,0.9999319850859841,99.9932,1,Critical,Priority 1,Urgent investigation,Review Required
+42675,1.52,11.442777777777778,1,0.9999287182660689,99.9929,1,Critical,Priority 1,Urgent investigation,Review Required
+10898,1.0,5.191666666666666,1,0.9999204762460292,99.992,1,Critical,Priority 1,Urgent investigation,Review Required
+154677,2.28,28.483888888888888,1,0.9999196809495013,99.992,1,Critical,Priority 1,Urgent investigation,Review Required
+141258,0.0,23.39,1,0.9999179206002808,99.9918,1,Critical,Priority 1,Urgent investigation,Review Required
+141259,0.0,23.39,1,0.9999179206002808,99.9918,1,Critical,Priority 1,Urgent investigation,Review Required
+30474,14.46,9.983888888888888,1,0.999916464533566,99.9916,1,Critical,Priority 1,Urgent investigation,Review Required
+74508,130.44,15.449444444444444,1,0.9999157609648057,99.9916,1,Critical,Priority 1,Urgent investigation,Review Required
+42636,11.38,11.439166666666667,1,0.9999151824116213,99.9915,1,Critical,Priority 1,Urgent investigation,Review Required
+73858,0.83,15.364166666666666,1,0.9999149346596383,99.9915,1,Critical,Priority 1,Urgent investigation,Review Required
+143334,0.0,23.690277777777776,1,0.9999119389482527,99.9912,1,Critical,Priority 1,Urgent investigation,Review Required
+143335,0.0,23.690277777777776,1,0.9999119389482527,99.9912,1,Critical,Priority 1,Urgent investigation,Review Required
+42757,0.0,11.453611111111112,1,0.9999097163285056,99.991,1,Critical,Priority 1,Urgent investigation,Review Required
+11881,1.0,5.680833333333333,1,0.9999071593443987,99.9907,1,Critical,Priority 1,Urgent investigation,Review Required
+150678,30.31,26.0775,1,0.9999053396980674,99.9905,1,Critical,Priority 1,Urgent investigation,Review Required
+150679,30.31,26.0775,1,0.9999053396980674,99.9905,1,Critical,Priority 1,Urgent investigation,Review Required
+42701,30.26,11.445555555555556,1,0.9999042408713902,99.9904,1,Critical,Priority 1,Urgent investigation,Review Required
+251867,3.9,43.204166666666666,1,0.999903788377831,99.9904,1,Critical,Priority 1,Urgent investigation,Review Required
+44271,1.0,11.630555555555556,1,0.9999036190854972,99.9904,1,Critical,Priority 1,Urgent investigation,Review Required
+263325,127.14,44.69305555555555,1,0.9999023088376986,99.9902,1,Critical,Priority 1,Urgent investigation,Review Required
+79836,1.75,16.16638888888889,1,0.999900659148037,99.9901,1,Critical,Priority 1,Urgent investigation,Review Required
+42946,0.76,11.474444444444444,1,0.9998995057975872,99.99,1,Critical,Priority 1,Urgent investigation,Review Required
+15752,99.99,7.551944444444445,1,0.9998976522555147,99.9898,1,Critical,Priority 1,Urgent investigation,Review Required
+15782,99.99,7.560833333333333,1,0.9998976522555147,99.9898,1,Critical,Priority 1,Urgent investigation,Review Required
+31003,111.7,10.047222222222222,1,0.9998941507633002,99.9894,1,Critical,Priority 1,Urgent investigation,Review Required
+43774,172.32,11.568333333333333,1,0.9998852245507865,99.9885,1,Critical,Priority 1,Urgent investigation,Review Required
+43682,53.95,11.5575,1,0.9998810291276468,99.9881,1,Critical,Priority 1,Urgent investigation,Review Required
+190369,175.9,35.77861111111111,1,0.9998779997985313,99.9878,1,Critical,Priority 1,Urgent investigation,Review Required
+43062,34.12,11.486944444444445,1,0.9998726083194421,99.9873,1,Critical,Priority 1,Urgent investigation,Review Required
+15737,99.99,7.545277777777778,1,0.999872297081852,99.9872,1,Critical,Priority 1,Urgent investigation,Review Required
+172788,144.62,33.67722222222222,1,0.9998692614939028,99.9869,1,Critical,Priority 1,Urgent investigation,Review Required
+150693,37.93,26.084444444444443,1,0.9998639103031056,99.9864,1,Critical,Priority 1,Urgent investigation,Review Required
+8843,0.0,3.359166666666667,1,0.9998618934574727,99.9862,1,Critical,Priority 1,Urgent investigation,Review Required
+74497,0.83,15.448333333333334,1,0.9998591023316219,99.9859,1,Critical,Priority 1,Urgent investigation,Review Required
+15567,99.99,7.489166666666667,1,0.9998571415996962,99.9857,1,Critical,Priority 1,Urgent investigation,Review Required
+157869,0.76,30.7075,1,0.9998563576649981,99.9856,1,Critical,Priority 1,Urgent investigation,Review Required
+42610,83.38,11.436111111111112,1,0.9998539652919648,99.9854,1,Critical,Priority 1,Urgent investigation,Review Required
+226878,0.0,40.23305555555555,1,0.9998531543027731,99.9853,1,Critical,Priority 1,Urgent investigation,Review Required
+92778,294.9,17.80361111111111,1,0.9998493391301999,99.9849,1,Critical,Priority 1,Urgent investigation,Review Required
+247996,51.37,42.71138888888889,1,0.9998470935844408,99.9847,1,Critical,Priority 1,Urgent investigation,Review Required
+53795,1.0,12.819166666666666,1,0.9998363766570332,99.9836,1,Critical,Priority 1,Urgent investigation,Review Required
+6821,1.0,2.392777777777778,1,0.9998330138719037,99.9833,1,Critical,Priority 1,Urgent investigation,Review Required
+6720,1.0,2.3375,1,0.9998294758973897,99.9829,1,Critical,Priority 1,Urgent investigation,Review Required
+6775,1.0,2.368888888888889,1,0.9998242621911666,99.9824,1,Critical,Priority 1,Urgent investigation,Review Required
+6735,1.0,2.3475,1,0.999822846802383,99.9823,1,Critical,Priority 1,Urgent investigation,Review Required
+6871,1.0,2.4325,1,0.9998168985066114,99.9817,1,Critical,Priority 1,Urgent investigation,Review Required
+150680,104.03,26.0775,1,0.9998150081926889,99.9815,1,Critical,Priority 1,Urgent investigation,Review Required
+150681,104.03,26.0775,1,0.9998150081926889,99.9815,1,Critical,Priority 1,Urgent investigation,Review Required
+251905,94.82,43.20944444444444,1,0.9998059104558068,99.9806,1,Critical,Priority 1,Urgent investigation,Review Required
+15811,99.99,7.57,1,0.999795003851443,99.9795,1,Critical,Priority 1,Urgent investigation,Review Required
+6530,1.0,2.1919444444444443,1,0.9997754483940156,99.9775,1,Critical,Priority 1,Urgent investigation,Review Required
+17367,99.99,7.960555555555556,1,0.9997641387319766,99.9764,1,Critical,Priority 1,Urgent investigation,Review Required
+230477,94.82,40.65111111111111,1,0.9997396503969833,99.974,1,Critical,Priority 1,Urgent investigation,Review Required
+17318,99.99,7.951388888888889,1,0.9996707862543711,99.9671,1,Critical,Priority 1,Urgent investigation,Review Required
+17408,99.99,7.97,1,0.9995426082071802,99.9543,1,Critical,Priority 1,Urgent investigation,Review Required
+17454,99.99,7.979444444444445,1,0.9994100999901104,99.941,1,Critical,Priority 1,Urgent investigation,Review Required
+178209,45.51,34.3125,1,0.9899451182340863,98.9945,1,Critical,Priority 1,Urgent investigation,Review Required
+30443,4.56,9.979444444444445,1,0.9899421936570343,98.9942,1,Critical,Priority 1,Urgent investigation,Review Required
+154669,0.0,28.466666666666665,1,0.9899414960559022,98.9941,1,Critical,Priority 1,Urgent investigation,Review Required
+11711,1.0,5.558611111111111,1,0.9899411220650859,98.9941,1,Critical,Priority 1,Urgent investigation,Review Required
+9488,1.0,3.9091666666666667,1,0.9899386068323708,98.9939,1,Critical,Priority 1,Urgent investigation,Review Required
+144109,310.42,23.851944444444445,1,0.9899384613267114,98.9938,1,Critical,Priority 1,Urgent investigation,Review Required
+243750,1.0,42.23833333333334,1,0.9899356330303619,98.9936,1,Critical,Priority 1,Urgent investigation,Review Required
+243849,1.0,42.24944444444444,1,0.9899356330303619,98.9936,1,Critical,Priority 1,Urgent investigation,Review Required
+244005,1.0,42.268055555555556,1,0.9899356330303619,98.9936,1,Critical,Priority 1,Urgent investigation,Review Required
+120506,99.85,21.06972222222222,1,0.9899318396817575,98.9932,1,Critical,Priority 1,Urgent investigation,Review Required
+108709,426.4,19.73138888888889,1,0.9899316674492313,98.9932,1,Critical,Priority 1,Urgent investigation,Review Required
+249964,0.77,42.960277777777776,1,0.9899310410703472,98.9931,1,Critical,Priority 1,Urgent investigation,Review Required
+9510,1.0,3.931111111111111,1,0.9899307996326837,98.9931,1,Critical,Priority 1,Urgent investigation,Review Required
+42785,45.49,11.456388888888888,1,0.9899300319551249,98.993,1,Critical,Priority 1,Urgent investigation,Review Required
+223619,1.0,39.84888888888889,1,0.9899294846442781,98.9929,1,Critical,Priority 1,Urgent investigation,Review Required
+46919,648.0,11.94111111111111,1,0.9899266466422886,98.9927,1,Critical,Priority 1,Urgent investigation,Review Required
+12109,1.0,5.846111111111111,1,0.9899249172654468,98.9925,1,Critical,Priority 1,Urgent investigation,Review Required
+77349,0.01,15.835277777777778,1,0.9899233096977725,98.9923,1,Critical,Priority 1,Urgent investigation,Review Required
+250762,0.77,43.07055555555556,1,0.9899180599949295,98.9918,1,Critical,Priority 1,Urgent investigation,Review Required
+156991,186.13,30.360555555555557,1,0.9899138219372025,98.9914,1,Critical,Priority 1,Urgent investigation,Review Required
+150716,11.4,26.101388888888888,1,0.9899102997488263,98.991,1,Critical,Priority 1,Urgent investigation,Review Required
+96995,7.53,18.343611111111112,1,0.9899096381506616,98.991,1,Critical,Priority 1,Urgent investigation,Review Required
+156989,0.0,30.360277777777778,1,0.9899096085050582,98.991,1,Critical,Priority 1,Urgent investigation,Review Required
+143732,240.77,23.77111111111111,1,0.9899086587625324,98.9909,1,Critical,Priority 1,Urgent investigation,Review Required
+244334,1.0,42.3075,1,0.9899055393583868,98.9906,1,Critical,Priority 1,Urgent investigation,Review Required
+252125,0.77,43.239444444444445,1,0.98990523719312,98.9905,1,Critical,Priority 1,Urgent investigation,Review Required
+44557,1.0,11.664166666666667,1,0.9899033652911503,98.9903,1,Critical,Priority 1,Urgent investigation,Review Required
+154695,346.94,28.50611111111111,1,0.9899006142136461,98.9901,1,Critical,Priority 1,Urgent investigation,Review Required
+6904,1.0,2.4683333333333333,1,0.9898992355598302,98.9899,1,Critical,Priority 1,Urgent investigation,Review Required
+243700,1.0,42.23222222222222,1,0.9898978359691479,98.9898,1,Critical,Priority 1,Urgent investigation,Review Required
+150648,8.54,26.06222222222222,1,0.9898957720175469,98.9896,1,Critical,Priority 1,Urgent investigation,Review Required
+142406,12.31,23.52611111111111,1,0.9898946097727211,98.9895,1,Critical,Priority 1,Urgent investigation,Review Required
+77388,444.17,15.840833333333334,1,0.9898910497041292,98.9891,1,Critical,Priority 1,Urgent investigation,Review Required
+42857,173.07,11.464722222222223,1,0.9898870714874896,98.9887,1,Critical,Priority 1,Urgent investigation,Review Required
+235645,122.68,41.244166666666665,1,0.9898868692815483,98.9887,1,Critical,Priority 1,Urgent investigation,Review Required
+15452,99.99,7.453611111111111,1,0.989882496773359,98.9882,1,Critical,Priority 1,Urgent investigation,Review Required
+15477,99.99,7.461944444444445,1,0.989882496773359,98.9882,1,Critical,Priority 1,Urgent investigation,Review Required
+15507,99.99,7.4719444444444445,1,0.989882496773359,98.9882,1,Critical,Priority 1,Urgent investigation,Review Required
+15540,99.99,7.480833333333333,1,0.989882496773359,98.9882,1,Critical,Priority 1,Urgent investigation,Review Required
+30497,111.7,9.986944444444445,1,0.9898818031232568,98.9882,1,Critical,Priority 1,Urgent investigation,Review Required
+263275,0.77,44.68611111111111,1,0.9898800697031223,98.988,1,Critical,Priority 1,Urgent investigation,Review Required
+226815,667.55,40.224444444444444,1,0.9898788313687796,98.9879,1,Critical,Priority 1,Urgent investigation,Review Required
+81187,45.64,16.339444444444446,1,0.9898711820266766,98.9871,1,Critical,Priority 1,Urgent investigation,Review Required
+262561,4.69,44.59361111111111,1,0.9898710026234018,98.9871,1,Critical,Priority 1,Urgent investigation,Review Required
+8846,30.39,3.359722222222222,1,0.9898693778716967,98.9869,1,Critical,Priority 1,Urgent investigation,Review Required
+203325,1.0,37.435,1,0.9898687565667459,98.9869,1,Critical,Priority 1,Urgent investigation,Review Required
+189588,67.9,35.68638888888889,1,0.9898657862281043,98.9866,1,Critical,Priority 1,Urgent investigation,Review Required
+154694,1.0,28.505277777777778,1,0.9898651532668898,98.9865,1,Critical,Priority 1,Urgent investigation,Review Required
+235635,0.76,41.24333333333333,1,0.989864516625448,98.9865,1,Critical,Priority 1,Urgent investigation,Review Required
+262827,0.77,44.62916666666667,1,0.989863748242204,98.9864,1,Critical,Priority 1,Urgent investigation,Review Required
+76930,1.0,15.779444444444444,1,0.9898636579717417,98.9864,1,Critical,Priority 1,Urgent investigation,Review Required
+252775,0.77,43.32361111111111,1,0.9898557065960746,98.9856,1,Critical,Priority 1,Urgent investigation,Review Required
+80761,113.92,16.289444444444445,1,0.989852834527001,98.9853,1,Critical,Priority 1,Urgent investigation,Review Required
+77100,5.0,15.801944444444445,1,0.989852308764771,98.9852,1,Critical,Priority 1,Urgent investigation,Review Required
+154671,104.0,28.469166666666666,1,0.9898514626927433,98.9851,1,Critical,Priority 1,Urgent investigation,Review Required
+10802,1.0,5.110833333333333,1,0.9898508986861673,98.9851,1,Critical,Priority 1,Urgent investigation,Review Required
+42529,340.11,11.427222222222222,1,0.9898508661879856,98.9851,1,Critical,Priority 1,Urgent investigation,Review Required
+88898,1.1,17.316944444444445,1,0.9898468503929412,98.9847,1,Critical,Priority 1,Urgent investigation,Review Required
+57471,0.76,13.311944444444444,1,0.989842645833455,98.9843,1,Critical,Priority 1,Urgent investigation,Review Required
+243548,57.73,42.214444444444446,1,0.9898304682167312,98.983,1,Critical,Priority 1,Urgent investigation,Review Required
+150685,1.0,26.08,1,0.9898261545793515,98.9826,1,Critical,Priority 1,Urgent investigation,Review Required
+23309,0.0,9.079444444444444,1,0.9898037239458796,98.9804,1,Critical,Priority 1,Urgent investigation,Review Required
+15226,99.99,7.384722222222222,1,0.9897711705088296,98.9771,1,Critical,Priority 1,Urgent investigation,Review Required
+6610,1.0,2.2472222222222222,1,0.9897591507166844,98.9759,1,Critical,Priority 1,Urgent investigation,Review Required
+154721,119.74,28.52111111111111,1,0.9799571054764696,97.9957,1,Critical,Priority 1,Urgent investigation,Review Required
+150661,44.9,26.07027777777778,1,0.97995433160152,97.9954,1,Critical,Priority 1,Urgent investigation,Review Required
+150662,44.9,26.07027777777778,1,0.97995433160152,97.9954,1,Critical,Priority 1,Urgent investigation,Review Required
+152296,9.82,27.009722222222223,1,0.9799451262548331,97.9945,1,Critical,Priority 1,Urgent investigation,Review Required
+50212,1.0,12.331388888888888,1,0.9799436417559991,97.9944,1,Critical,Priority 1,Urgent investigation,Review Required
+123142,254.76,21.340555555555557,1,0.9799386048271407,97.9939,1,Critical,Priority 1,Urgent investigation,Review Required
+223573,1.0,39.842777777777776,1,0.9799383478975234,97.9938,1,Critical,Priority 1,Urgent investigation,Review Required
+251478,0.77,43.155277777777776,1,0.9799336352027949,97.9934,1,Critical,Priority 1,Urgent investigation,Review Required
+10569,1.0,4.866666666666666,1,0.9799307996326837,97.9931,1,Critical,Priority 1,Urgent investigation,Review Required
+42697,88.23,11.445277777777777,1,0.9799294805059254,97.9929,1,Critical,Priority 1,Urgent investigation,Review Required
+12262,1.0,5.949722222222222,1,0.9799249172654468,97.9925,1,Critical,Priority 1,Urgent investigation,Review Required
+9036,1.0,3.4991666666666665,1,0.97992457655002,97.9925,1,Critical,Priority 1,Urgent investigation,Review Required
+10892,188.78,5.1875,1,0.9799195363403267,97.992,1,Critical,Priority 1,Urgent investigation,Review Required
+30315,7.61,9.962777777777777,1,0.9799183120133316,97.9918,1,Critical,Priority 1,Urgent investigation,Review Required
+42550,88.23,11.429722222222223,1,0.9799158099035482,97.9916,1,Critical,Priority 1,Urgent investigation,Review Required
+150655,0.01,26.065,1,0.9799154123342985,97.9915,1,Critical,Priority 1,Urgent investigation,Review Required
+263878,0.38,44.765,1,0.9799127307207162,97.9913,1,Critical,Priority 1,Urgent investigation,Review Required
+150666,209.65,26.07111111111111,1,0.9799100198122772,97.991,1,Critical,Priority 1,Urgent investigation,Review Required
+27628,18.96,9.620555555555555,1,0.979907651837892,97.9908,1,Critical,Priority 1,Urgent investigation,Review Required
+9180,1.0,3.6461111111111113,1,0.9799035246390002,97.9904,1,Critical,Priority 1,Urgent investigation,Review Required
+229713,1.18,40.56166666666667,1,0.9799002999488208,97.99,1,Critical,Priority 1,Urgent investigation,Review Required
+150926,45.48,26.150277777777777,1,0.9798936126735068,97.9894,1,Critical,Priority 1,Urgent investigation,Review Required
+143729,1.0,23.77027777777778,1,0.97988885623049,97.9889,1,Critical,Priority 1,Urgent investigation,Review Required
+6900,1.0,2.466111111111111,1,0.9798840029276604,97.9884,1,Critical,Priority 1,Urgent investigation,Review Required
+88259,6.62,17.238611111111112,1,0.9798798326343011,97.988,1,Critical,Priority 1,Urgent investigation,Review Required
+77683,1.0,15.87861111111111,1,0.9798765765517726,97.9877,1,Critical,Priority 1,Urgent investigation,Review Required
+140787,1.0,23.315,1,0.9798713184619932,97.9871,1,Critical,Priority 1,Urgent investigation,Review Required
+42008,0.76,11.366111111111111,1,0.9798654444292161,97.9865,1,Critical,Priority 1,Urgent investigation,Review Required
+279864,390.0,46.98388888888889,1,0.9798602704560883,97.986,1,Critical,Priority 1,Urgent investigation,Review Required
+163150,17.06,32.13638888888889,1,0.9798554079471324,97.9855,1,Critical,Priority 1,Urgent investigation,Review Required
+6718,1.0,2.3355555555555556,1,0.9798497105991737,97.985,1,Critical,Priority 1,Urgent investigation,Review Required
+42591,5.3,11.434444444444445,1,0.9798495101731031,97.985,1,Critical,Priority 1,Urgent investigation,Review Required
+241446,10.7,41.9525,1,0.9798400839937077,97.984,1,Critical,Priority 1,Urgent investigation,Review Required
+208652,39.45,38.11416666666667,1,0.9798369040136342,97.9837,1,Critical,Priority 1,Urgent investigation,Review Required
+79526,1.0,16.127777777777776,1,0.9798363323626557,97.9836,1,Critical,Priority 1,Urgent investigation,Review Required
+163587,65.0,32.240833333333335,1,0.9798344584052345,97.9834,1,Critical,Priority 1,Urgent investigation,Review Required
+157872,80.22,30.70888888888889,1,0.9798152211107423,97.9815,1,Critical,Priority 1,Urgent investigation,Review Required
+43205,106.55,11.50361111111111,1,0.9798151864943572,97.9815,1,Critical,Priority 1,Urgent investigation,Review Required
+8616,1.0,3.230277777777778,1,0.9797788842539198,97.9779,1,Critical,Priority 1,Urgent investigation,Review Required
+9253,1.0,3.700833333333333,1,0.9797695444503121,97.977,1,Critical,Priority 1,Urgent investigation,Review Required
+43161,273.01,11.499166666666667,1,0.9797678116814237,97.9768,1,Critical,Priority 1,Urgent investigation,Review Required
+53592,1.0,12.793611111111112,1,0.9797653834295887,97.9765,1,Critical,Priority 1,Urgent investigation,Review Required
+6428,1.0,2.113888888888889,1,0.9797648632159668,97.9765,1,Critical,Priority 1,Urgent investigation,Review Required
+6332,1.0,2.0905555555555555,1,0.9797639553579394,97.9764,1,Critical,Priority 1,Urgent investigation,Review Required
+106680,227.3,19.464166666666667,1,0.979763071522106,97.9763,1,Critical,Priority 1,Urgent investigation,Review Required
+6335,1.0,2.0930555555555554,1,0.9797267003430945,97.9727,1,Critical,Priority 1,Urgent investigation,Review Required
+15167,99.99,7.3675,1,0.9797123682104183,97.9712,1,Critical,Priority 1,Urgent investigation,Review Required
+15205,99.99,7.376666666666667,1,0.9796669426020206,97.9667,1,Critical,Priority 1,Urgent investigation,Review Required
+204065,345.0,37.52638888888889,1,0.9795761319117468,97.9576,1,Critical,Priority 1,Urgent investigation,Review Required
+201099,0.0,37.1475,1,0.9793248029153366,97.9325,1,Critical,Priority 1,Urgent investigation,Review Required
+154698,7.59,28.506944444444443,1,0.9699215320240433,96.9922,1,Critical,Priority 1,Urgent investigation,Review Required
+221019,320.01,39.55388888888889,1,0.9698891669287316,96.9889,1,Critical,Priority 1,Urgent investigation,Review Required
+30385,1.0,9.971944444444444,1,0.9698876250906011,96.9888,1,Critical,Priority 1,Urgent investigation,Review Required
+42474,3.79,11.421111111111111,1,0.9698872137522517,96.9887,1,Critical,Priority 1,Urgent investigation,Review Required
+119782,124.53,20.994722222222222,1,0.9698852183131126,96.9885,1,Critical,Priority 1,Urgent investigation,Review Required
+120086,109.9,21.029444444444444,0,0.9698703298472481,96.987,1,Critical,Priority 1,Urgent investigation,Review Required
+88308,180.0,17.244444444444444,1,0.9698674800118039,96.9867,1,Critical,Priority 1,Urgent investigation,Review Required
+234575,0.0,41.11888888888889,1,0.9698540637434945,96.9854,1,Critical,Priority 1,Urgent investigation,Review Required
+238367,2.0,41.56666666666667,1,0.9698511506564352,96.9851,1,Critical,Priority 1,Urgent investigation,Review Required
+83054,6.27,16.57472222222222,1,0.9698430887636066,96.9843,1,Critical,Priority 1,Urgent investigation,Review Required
+8336,1.0,3.0919444444444446,1,0.9698404728964845,96.984,1,Critical,Priority 1,Urgent investigation,Review Required
+30101,60.6,9.936388888888889,1,0.9698347689695478,96.9835,1,Critical,Priority 1,Urgent investigation,Review Required
+30399,9.13,9.973888888888888,1,0.9698234245824203,96.9823,1,Critical,Priority 1,Urgent investigation,Review Required
+243394,0.01,42.19888888888889,1,0.9698088787056451,96.9809,1,Critical,Priority 1,Urgent investigation,Review Required
+223579,8.9,39.84388888888889,1,0.9698009657190773,96.9801,1,Critical,Priority 1,Urgent investigation,Review Required
+150645,75.86,26.061944444444446,1,0.9697953588477013,96.9795,1,Critical,Priority 1,Urgent investigation,Review Required
+16781,99.99,7.8175,1,0.9697832672576305,96.9783,1,Critical,Priority 1,Urgent investigation,Review Required
+213117,8.3,38.64361111111111,1,0.9697810069904219,96.9781,1,Critical,Priority 1,Urgent investigation,Review Required
+73785,1.0,15.355277777777777,1,0.9697746912320312,96.9775,1,Critical,Priority 1,Urgent investigation,Review Required
+192530,1.0,36.03916666666667,1,0.9697570916399944,96.9757,1,Critical,Priority 1,Urgent investigation,Review Required
+47803,88.0,12.046944444444444,1,0.9696949607376483,96.9695,1,Critical,Priority 1,Urgent investigation,Review Required
+8297,1.0,3.077777777777778,1,0.9696723728473452,96.9672,1,Critical,Priority 1,Urgent investigation,Review Required
+239500,50.0,41.705,1,0.969657083618688,96.9657,1,Critical,Priority 1,Urgent investigation,Review Required
+177196,11.0,34.18833333333333,1,0.9696523558805338,96.9652,1,Critical,Priority 1,Urgent investigation,Review Required
+6883,1.1,2.4466666666666668,1,0.9695362817225136,96.9536,1,Critical,Priority 1,Urgent investigation,Review Required
+237108,0.0,41.41555555555556,1,0.9692510551983865,96.9251,1,Critical,Priority 1,Urgent investigation,Review Required
+120838,99.9,21.105,1,0.9599323250050528,95.9932,1,Critical,Priority 1,Urgent investigation,Review Required
+27750,19.02,9.635277777777778,1,0.959896816625346,95.9897,1,Critical,Priority 1,Urgent investigation,Review Required
+42959,9.99,11.475833333333334,1,0.959879181620454,95.9879,1,Critical,Priority 1,Urgent investigation,Review Required
+75512,170.92,15.582777777777778,1,0.9598666441180108,95.9867,1,Critical,Priority 1,Urgent investigation,Review Required
+42742,459.07,11.451944444444445,1,0.9598652639798451,95.9865,1,Critical,Priority 1,Urgent investigation,Review Required
+27739,125.3,9.634444444444444,1,0.9598639239019936,95.9864,1,Critical,Priority 1,Urgent investigation,Review Required
+69499,8.0,14.8475,1,0.9598633119634806,95.9863,1,Critical,Priority 1,Urgent investigation,Review Required
+154372,2.28,28.1425,1,0.9598597906497581,95.986,1,Critical,Priority 1,Urgent investigation,Review Required
+43429,364.19,11.529166666666667,1,0.9598382090247989,95.9838,1,Critical,Priority 1,Urgent investigation,Review Required
+154455,147.87,28.22138888888889,1,0.9598348801996012,95.9835,1,Critical,Priority 1,Urgent investigation,Review Required
+68523,0.76,14.730833333333333,1,0.9598316125346493,95.9832,1,Critical,Priority 1,Urgent investigation,Review Required
+114272,16.48,20.391111111111112,1,0.9598297019555233,95.983,1,Critical,Priority 1,Urgent investigation,Review Required
+151463,1.63,26.544166666666666,1,0.9598282242836653,95.9828,1,Critical,Priority 1,Urgent investigation,Review Required
+212517,0.01,38.58166666666666,1,0.9598183807915238,95.9818,1,Critical,Priority 1,Urgent investigation,Review Required
+141260,512.25,23.39,1,0.9598007210659928,95.9801,1,Critical,Priority 1,Urgent investigation,Review Required
+141261,512.25,23.39,1,0.9598007210659928,95.9801,1,Critical,Priority 1,Urgent investigation,Review Required
+106999,3.79,19.508055555555554,1,0.9597873114945332,95.9787,1,Critical,Priority 1,Urgent investigation,Review Required
+151007,1.0,26.211666666666666,1,0.9597856098313851,95.9786,1,Critical,Priority 1,Urgent investigation,Review Required
+151008,1.0,26.211666666666666,1,0.9597856098313851,95.9786,1,Critical,Priority 1,Urgent investigation,Review Required
+151009,1.0,26.211666666666666,1,0.9597856098313851,95.9786,1,Critical,Priority 1,Urgent investigation,Review Required
+151010,1.0,26.211666666666666,1,0.9597856098313851,95.9786,1,Critical,Priority 1,Urgent investigation,Review Required
+281145,245.0,47.21277777777778,1,0.9597686347775262,95.9769,1,Critical,Priority 1,Urgent investigation,Review Required
+147549,1.18,24.63111111111111,1,0.9597640867261759,95.9764,1,Critical,Priority 1,Urgent investigation,Review Required
+52467,1.0,12.62861111111111,1,0.959754708991968,95.9755,1,Critical,Priority 1,Urgent investigation,Review Required
+6337,1.0,2.0952777777777776,1,0.9595601370460228,95.956,1,Critical,Priority 1,Urgent investigation,Review Required
+255404,4.97,43.66861111111111,1,0.9593760267143513,95.9376,1,Critical,Priority 1,Urgent investigation,Review Required
+125343,106.9,21.563055555555554,1,0.9499222310788418,94.9922,1,Critical,Priority 1,Urgent investigation,Review Required
+12370,1.0,6.017222222222222,1,0.9499177127441979,94.9918,1,Critical,Priority 1,Urgent investigation,Review Required
+79884,270.0,16.172777777777778,1,0.9499007703857134,94.9901,1,Critical,Priority 1,Urgent investigation,Review Required
+111691,238.9,20.090833333333332,1,0.9498985254187581,94.9899,1,Critical,Priority 1,Urgent investigation,Review Required
+150698,97.0,26.08888888888889,1,0.9498944393605236,94.9894,1,Critical,Priority 1,Urgent investigation,Review Required
+150688,1.0,26.0825,1,0.9498740550780753,94.9874,1,Critical,Priority 1,Urgent investigation,Review Required
+201602,130.21,37.21055555555556,1,0.9498596880726667,94.986,1,Critical,Priority 1,Urgent investigation,Review Required
+52585,1.0,12.650277777777777,1,0.9498572993745137,94.9857,1,Critical,Priority 1,Urgent investigation,Review Required
+122480,219.8,21.270833333333332,1,0.9498411080332662,94.9841,1,Critical,Priority 1,Urgent investigation,Review Required
+268376,39.98,45.32805555555556,1,0.9498182337752578,94.9818,1,Critical,Priority 1,Urgent investigation,Review Required
+64461,99.99,14.209722222222222,1,0.9498087847205414,94.9809,1,Critical,Priority 1,Urgent investigation,Review Required
+46910,1.0,11.940277777777778,1,0.9498071175707112,94.9807,1,Critical,Priority 1,Urgent investigation,Review Required
+64412,99.99,14.204166666666667,1,0.949795994348736,94.9796,1,Critical,Priority 1,Urgent investigation,Review Required
+222134,144.8,39.67777777777778,1,0.9497931203652077,94.9793,1,Critical,Priority 1,Urgent investigation,Review Required
+64330,99.99,14.197777777777778,1,0.949789482718016,94.9789,1,Critical,Priority 1,Urgent investigation,Review Required
+93425,1.0,17.892222222222223,1,0.949783975999638,94.9784,1,Critical,Priority 1,Urgent investigation,Review Required
+276865,349.08,46.48277777777778,1,0.9497694937205188,94.9769,1,Critical,Priority 1,Urgent investigation,Review Required
+6447,1.0,2.131111111111111,1,0.949768161324322,94.9768,1,Critical,Priority 1,Urgent investigation,Review Required
+14198,99.99,7.008611111111111,1,0.9496357308653696,94.9636,1,Critical,Priority 1,Urgent investigation,Review Required
+16416,23.36,7.717777777777778,1,0.9496148568820465,94.9615,1,Critical,Priority 1,Urgent investigation,Review Required
+6109,59.0,1.9405555555555556,1,0.9495197714702389,94.952,1,Critical,Priority 1,Urgent investigation,Review Required
+191691,0.0,35.93638888888889,1,0.9493169183839727,94.9317,1,Critical,Priority 1,Urgent investigation,Review Required
+45733,1.0,11.798333333333334,1,0.9398968316480577,93.9897,1,Critical,Priority 1,Urgent investigation,Review Required
+151012,1.0,26.212222222222223,1,0.9398839132154734,93.9884,1,Critical,Priority 1,Urgent investigation,Review Required
+235617,0.76,41.24111111111111,1,0.9398639517699187,93.9864,1,Critical,Priority 1,Urgent investigation,Review Required
+190042,0.76,35.73972222222222,0,0.9398573355394853,93.9857,1,Critical,Priority 1,Urgent investigation,Review Required
+153836,1.0,27.860555555555557,1,0.9398450159676242,93.9845,1,Critical,Priority 1,Urgent investigation,Review Required
+70142,112.45,14.924166666666666,1,0.9397981496833137,93.9798,1,Critical,Priority 1,Urgent investigation,Review Required
+99507,489.71,18.65277777777778,1,0.9397812520660331,93.9781,1,Critical,Priority 1,Urgent investigation,Review Required
+10691,1218.89,5.024444444444445,1,0.9397541799176699,93.9754,1,Critical,Priority 1,Urgent investigation,Review Required
+261926,156.0,44.511944444444445,1,0.9397115638553444,93.9712,1,Critical,Priority 1,Urgent investigation,Review Required
+154634,22.04,28.421666666666667,1,0.9396987439868214,93.9699,1,Critical,Priority 1,Urgent investigation,Review Required
+14212,99.99,7.015,1,0.9396181808069477,93.9618,1,Critical,Priority 1,Urgent investigation,Review Required
+102442,1.0,18.94638888888889,1,0.9396014810260486,93.9601,1,Critical,Priority 1,Urgent investigation,Review Required
+102443,1.0,18.94638888888889,1,0.9396014810260486,93.9601,1,Critical,Priority 1,Urgent investigation,Review Required
+102444,1.0,18.94638888888889,1,0.9396014810260486,93.9601,1,Critical,Priority 1,Urgent investigation,Review Required
+102445,1.0,18.94638888888889,1,0.9396014810260486,93.9601,1,Critical,Priority 1,Urgent investigation,Review Required
+102446,1.0,18.94638888888889,1,0.9396014810260486,93.9601,1,Critical,Priority 1,Urgent investigation,Review Required
+102447,1.0,18.94638888888889,1,0.9396014810260486,93.9601,1,Critical,Priority 1,Urgent investigation,Review Required
+6339,1.0,2.0975,1,0.9395614689385386,93.9561,1,Critical,Priority 1,Urgent investigation,Review Required
+191360,4.87,35.895,1,0.9394181584719314,93.9418,1,Critical,Priority 1,Urgent investigation,Review Required
+84544,454.82,16.764722222222222,1,0.929874875127441,92.9875,1,Critical,Priority 1,Urgent investigation,Review Required
+192383,2.0,36.01888888888889,1,0.9298720947840438,92.9872,1,Critical,Priority 1,Urgent investigation,Review Required
+234633,1.59,41.12583333333333,1,0.9298686694108036,92.9869,1,Critical,Priority 1,Urgent investigation,Review Required
+234634,1.59,41.12583333333333,1,0.9298686694108036,92.9869,1,Critical,Priority 1,Urgent investigation,Review Required
+149523,52.69,25.390833333333333,1,0.9297963092871474,92.9796,1,Critical,Priority 1,Urgent investigation,Review Required
+83418,5.91,16.622222222222224,1,0.9297779388184911,92.9778,1,Critical,Priority 1,Urgent investigation,Review Required
+18774,0.68,8.264722222222222,1,0.929733724004402,92.9734,1,Critical,Priority 1,Urgent investigation,Review Required
+94219,720.38,17.995833333333334,1,0.9297135443868734,92.9714,1,Critical,Priority 1,Urgent investigation,Review Required
+41396,1.0,11.295,1,0.9297055684949445,92.9706,1,Critical,Priority 1,Urgent investigation,Review Required
+223367,1.0,39.82055555555556,1,0.9294804616532262,92.948,1,Critical,Priority 1,Urgent investigation,Review Required
+167185,105.89,32.925555555555555,1,0.9293820016609149,92.9382,1,Critical,Priority 1,Urgent investigation,Review Required
+88877,1.0,17.31388888888889,1,0.9275367969890234,92.7537,1,Critical,Priority 1,Urgent investigation,Review Required
+57616,0.76,13.328333333333333,1,0.9198610373720432,91.9861,1,Critical,Priority 1,Urgent investigation,Review Required
+215985,592.9,38.974444444444444,1,0.9198146810373891,91.9815,1,Critical,Priority 1,Urgent investigation,Review Required
+26803,19.02,9.515555555555556,1,0.919814461800234,91.9814,1,Critical,Priority 1,Urgent investigation,Review Required
+204504,84.28,37.58722222222222,1,0.9197179261761296,91.9718,1,Critical,Priority 1,Urgent investigation,Review Required
+137706,1.0,22.858055555555556,1,0.9196843122071598,91.9684,1,Critical,Priority 1,Urgent investigation,Review Required
+44092,99.99,11.608611111111111,1,0.9196477813093122,91.9648,1,Critical,Priority 1,Urgent investigation,Review Required
+82401,18.98,16.495833333333334,1,0.9195988697183881,91.9599,1,Critical,Priority 1,Urgent investigation,Review Required
+107068,318.11,19.519444444444446,1,0.9098545362205748,90.9855,1,Critical,Priority 1,Urgent investigation,Review Required
+116140,76.94,20.599722222222223,1,0.9098296589123005,90.983,1,Critical,Priority 1,Urgent investigation,Review Required
+212645,727.91,38.595,1,0.9097810640569027,90.9781,1,Critical,Priority 1,Urgent investigation,Review Required
+116405,311.28,20.628333333333334,1,0.909762458614447,90.9762,1,Critical,Priority 1,Urgent investigation,Review Required
+107638,824.83,19.593333333333334,1,0.9097194641618895,90.9719,1,Critical,Priority 1,Urgent investigation,Review Required
+46999,204.27,11.952222222222222,1,0.909714644325392,90.9715,1,Critical,Priority 1,Urgent investigation,Review Required
+221042,2.0,39.558055555555555,1,0.9096468400770241,90.9647,1,Critical,Priority 1,Urgent investigation,Review Required
+189702,93.35,35.69972222222222,1,0.9095537829420008,90.9554,1,Critical,Priority 1,Urgent investigation,Review Required
+81610,1389.56,16.391944444444444,1,0.9094864482381831,90.9486,1,Critical,Priority 1,Urgent investigation,Review Required
+17481,99.99,7.9875,1,0.9094372848941464,90.9437,1,Critical,Priority 1,Urgent investigation,Review Required
+248297,0.0,42.74305555555556,1,0.9093097590738796,90.931,1,Critical,Priority 1,Urgent investigation,Review Required
+117975,12.01,20.804166666666667,0,0.9093009664961769,90.9301,1,Critical,Priority 1,Urgent investigation,Review Required
+124116,1.0,21.439444444444444,1,0.8997949671674838,89.9795,1,Critical,Priority 1,Urgent investigation,Review Required
+280144,0.76,47.04083333333333,1,0.8997857879362919,89.9786,1,Critical,Priority 1,Urgent investigation,Review Required
+191545,80.9,35.91888888888889,1,0.8997835350436467,89.9784,1,Critical,Priority 1,Urgent investigation,Review Required
+63635,99.99,14.113333333333333,1,0.8997798949247834,89.978,1,Critical,Priority 1,Urgent investigation,Review Required
+63422,99.99,14.085,1,0.8997755671028282,89.9776,1,Critical,Priority 1,Urgent investigation,Review Required
+61788,360.0,13.884722222222223,1,0.899672570938569,89.9673,1,Critical,Priority 1,Urgent investigation,Review Required
+69981,0.0,14.905,1,0.8996323791367452,89.9632,1,Critical,Priority 1,Urgent investigation,Review Required
+249168,1504.93,42.855,1,0.8995792379461424,89.9579,1,Critical,Priority 1,Urgent investigation,Review Required
+261474,4.9,44.45388888888889,1,0.8993249701071975,89.9325,1,Critical,Priority 1,Urgent investigation,Review Required
+184380,25.0,35.060833333333335,1,0.8898784109524779,88.9878,1,Critical,Priority 1,Urgent investigation,Review Required
+238223,1.1,41.550555555555555,1,0.8898578794589462,88.9858,1,Critical,Priority 1,Urgent investigation,Review Required
+203329,925.31,37.435833333333335,1,0.8897506187696458,88.9751,1,Critical,Priority 1,Urgent investigation,Review Required
+230077,0.77,40.60527777777778,1,0.8798077770587547,87.9808,1,Critical,Priority 1,Urgent investigation,Review Required
+135719,7.57,22.60333333333333,1,0.8797645759882973,87.9765,1,Critical,Priority 1,Urgent investigation,Review Required
+86156,101.5,16.974444444444444,1,0.8797642162591971,87.9764,1,Critical,Priority 1,Urgent investigation,Review Required
+154878,1.52,28.7375,0,0.8797402183579686,87.974,1,Critical,Priority 1,Urgent investigation,Review Required
+41570,1.0,11.317222222222222,1,0.879701466671632,87.9701,1,Critical,Priority 1,Urgent investigation,Review Required
+199897,1335.0,36.995555555555555,1,0.8796984869465182,87.9698,1,Critical,Priority 1,Urgent investigation,Review Required
+261057,45.51,44.40111111111111,1,0.8796097072313637,87.961,1,Critical,Priority 1,Urgent investigation,Review Required
+274476,39.9,46.11888888888889,1,0.8794455817916389,87.9446,1,Critical,Priority 1,Urgent investigation,Review Required
+218443,195.66,39.25555555555555,1,0.8698207675704913,86.9821,1,Critical,Priority 1,Urgent investigation,Review Required
+8618,1.0,3.2319444444444443,1,0.869669613027899,86.967,1,Critical,Priority 1,Urgent investigation,Review Required
+167306,105.89,32.945277777777775,1,0.8694692401696388,86.9469,1,Critical,Priority 1,Urgent investigation,Review Required
+151808,33.59,26.7475,1,0.8597201552868434,85.972,1,Critical,Priority 1,Urgent investigation,Review Required
+8313,1.0,3.081111111111111,1,0.8597089616171251,85.9709,1,Critical,Priority 1,Urgent investigation,Review Required
+153886,0.76,27.916944444444443,1,0.8596935892557244,85.9694,1,Critical,Priority 1,Urgent investigation,Review Required
+154588,0.0,28.365,1,0.8596817370934667,85.9682,1,Critical,Priority 1,Urgent investigation,Review Required
+43625,39.45,11.550555555555556,1,0.8596057932093334,85.9606,1,Critical,Priority 1,Urgent investigation,Review Required
+149870,18.0,25.58111111111111,1,0.8595482871774055,85.9548,1,Critical,Priority 1,Urgent investigation,Review Required
+255557,0.77,43.69,1,0.859147206916755,85.9147,1,Critical,Priority 1,Urgent investigation,Review Required
+6473,1.0,2.15,1,0.8497945299556676,84.9795,1,Critical,Priority 1,Urgent investigation,Review Required
+6642,1.0,2.2691666666666666,1,0.8497688332809722,84.9769,1,Critical,Priority 1,Urgent investigation,Review Required
+59540,19.73,13.578888888888889,1,0.8497172901174812,84.9717,1,Critical,Priority 1,Urgent investigation,Review Required
+89191,1402.16,17.351944444444445,1,0.8496241688689014,84.9624,1,Critical,Priority 1,Urgent investigation,Review Required
+258404,296.0,44.06611111111111,1,0.8495845747426282,84.9585,1,Critical,Priority 1,Urgent investigation,Review Required
+189879,1.0,35.72083333333333,1,0.8495534108486907,84.9553,1,Critical,Priority 1,Urgent investigation,Review Required
+40526,1.0,11.187777777777777,1,0.8490130732590608,84.9013,1,Critical,Priority 1,Urgent investigation,Review Required
+181967,40.0,34.77777777777778,1,0.8397414885087682,83.9741,1,Critical,Priority 1,Urgent investigation,Review Required
+45204,1.0,11.735277777777778,1,0.839704527979801,83.9705,1,Critical,Priority 1,Urgent investigation,Review Required
+151731,18.96,26.704166666666666,1,0.8396769613547491,83.9677,1,Critical,Priority 1,Urgent investigation,Review Required
+16111,1.0,7.645555555555555,0,0.8391356597796367,83.9136,1,Critical,Priority 1,Urgent investigation,Review Required
+123271,1.0,21.351944444444445,1,0.8373488452399218,83.7349,1,Critical,Priority 1,Urgent investigation,Review Required
+192585,362.55,36.04555555555555,1,0.829841123986794,82.9841,1,Critical,Priority 1,Urgent investigation,Review Required
+247674,247.86,42.68138888888889,1,0.8294990860028827,82.9499,1,Critical,Priority 1,Urgent investigation,Review Required
+14921,1.0,7.2825,0,0.8290546268099517,82.9055,1,Critical,Priority 1,Urgent investigation,Review Required
+241255,9.29,41.930277777777775,1,0.8196852816304485,81.9685,1,Critical,Priority 1,Urgent investigation,Review Required
+70590,261.87,14.9825,1,0.8195117232684548,81.9512,1,Critical,Priority 1,Urgent investigation,Review Required
+149865,1.0,25.579722222222223,0,0.819289083719622,81.9289,1,Critical,Priority 1,Urgent investigation,Review Required
+149866,1.0,25.579722222222223,0,0.819289083719622,81.9289,1,Critical,Priority 1,Urgent investigation,Review Required
+79537,1.0,16.129722222222224,1,0.8190709254696915,81.9071,1,Critical,Priority 1,Urgent investigation,Review Required
+123239,1.0,21.349166666666665,1,0.8179421982547571,81.7942,1,Critical,Priority 1,Urgent investigation,Review Required
+249608,35.0,42.914722222222224,1,0.8097803558026615,80.978,1,Critical,Priority 1,Urgent investigation,Review Required
+149875,600.73,25.58388888888889,1,0.8096690984279324,80.9669,1,Critical,Priority 1,Urgent investigation,Review Required
+123202,1.0,21.345833333333335,1,0.8080935259215896,80.8094,1,Critical,Priority 1,Urgent investigation,Review Required
+152020,1.0,26.865833333333335,1,0.7996730339585986,79.9673,1,Critical,Priority 1,Urgent investigation,Review Required
+18467,0.68,8.201666666666666,1,0.7981828263194134,79.8183,1,Critical,Priority 1,Urgent investigation,Review Required
+95598,1354.25,18.1625,1,0.7896853383859443,78.9685,1,Critical,Priority 1,Urgent investigation,Review Required
+10457,1.0,4.734444444444445,0,0.789670264175868,78.967,1,Critical,Priority 1,Urgent investigation,Review Required
+154685,0.01,28.49222222222222,1,0.789652942121787,78.9653,1,Critical,Priority 1,Urgent investigation,Review Required
+40086,1.0,11.135,1,0.7880874593292208,78.8087,1,Critical,Priority 1,Urgent investigation,Review Required
+149358,38.76,25.29861111111111,1,0.77966973475128,77.967,1,Critical,Priority 1,Urgent investigation,Review Required
+44002,802.52,11.595277777777778,1,0.779572969358436,77.9573,1,Critical,Priority 1,Urgent investigation,Review Required
+203701,0.0,37.48,1,0.7794245146494017,77.9425,1,Critical,Priority 1,Urgent investigation,Review Required
+237427,1.0,41.45444444444445,1,0.7780684099073565,77.8068,1,Critical,Priority 1,Urgent investigation,Review Required
+154235,1.0,28.034444444444443,1,0.7696027996139178,76.9603,1,Critical,Priority 1,Urgent investigation,Review Required
+274469,2.0,46.1175,0,0.7692321057940587,76.9232,1,Critical,Priority 1,Urgent investigation,Review Required
+220726,324.59,39.522222222222226,1,0.7689794975005715,76.8979,1,Critical,Priority 1,Urgent investigation,Review Required
+215133,723.21,38.875277777777775,1,0.7598780189964224,75.9878,1,Critical,Priority 1,Urgent investigation,Review Required
+143189,2.0,23.66138888888889,1,0.7596363915804,75.9636,1,Critical,Priority 1,Urgent investigation,Review Required
+149588,1.0,25.423333333333332,1,0.7591580679010907,75.9158,1,Critical,Priority 1,Urgent investigation,Review Required
+105179,1.0,19.27611111111111,1,0.7577956387976793,75.7796,1,Critical,Priority 1,Urgent investigation,Review Required
+214663,120.54,38.82416666666666,1,0.7497602441516374,74.976,1,High,Priority 2,Prioritized manual review,Review Required
+183107,0.0,34.905,1,0.7491306826663334,74.9131,1,High,Priority 2,Prioritized manual review,Review Required
+251882,3.14,43.20611111111111,1,0.7456483701651833,74.5648,1,High,Priority 2,Prioritized manual review,Review Required
+154961,2.27,28.835555555555555,1,0.739768137966786,73.9768,1,High,Priority 2,Prioritized manual review,Review Required
+96790,101.5,18.315555555555555,1,0.7396185621382853,73.9619,1,High,Priority 2,Prioritized manual review,Review Required
+248972,0.76,42.82805555555556,1,0.7393945952085217,73.9395,1,High,Priority 2,Prioritized manual review,Review Required
+6330,1.0,2.088611111111111,1,0.739104283353282,73.9104,1,High,Priority 2,Prioritized manual review,Review Required
+192688,276.17,36.05777777777778,1,0.7244118060426069,72.4412,1,High,Priority 2,Prioritized manual review,Review Required
+16852,1.0,7.8425,0,0.7195063579367832,71.9506,1,High,Priority 2,Prioritized manual review,Review Required
+198869,1.0,36.85777777777778,1,0.7181949404089574,71.8195,1,High,Priority 2,Prioritized manual review,Review Required
+18810,30.3,8.27361111111111,1,0.7094188704542884,70.9419,1,High,Priority 2,Prioritized manual review,Review Required
+163770,19.99,32.27638888888889,0,0.7093994248172524,70.9399,1,High,Priority 2,Prioritized manual review,Review Required
+83298,319.2,16.60472222222222,1,0.7090299028889204,70.903,1,High,Priority 2,Prioritized manual review,Review Required
+149578,1.0,25.41722222222222,1,0.7087538702240579,70.8754,1,High,Priority 2,Prioritized manual review,Review Required
+14171,99.99,6.999444444444444,1,0.6996723092234898,69.9672,1,High,Priority 2,Prioritized manual review,Review Required
+23423,717.15,9.095833333333333,1,0.6896929552489959,68.9693,1,High,Priority 2,Prioritized manual review,Review Required
+16864,730.86,7.845,1,0.6896902692144435,68.969,1,High,Priority 2,Prioritized manual review,Review Required
+280150,77.89,47.04194444444445,1,0.6895057526734308,68.9506,1,High,Priority 2,Prioritized manual review,Review Required
+39184,776.83,11.035833333333333,1,0.6876146414187058,68.7615,1,High,Priority 2,Prioritized manual review,Review Required
+96342,98.01,18.25777777777778,1,0.686856776046201,68.6857,1,High,Priority 2,Prioritized manual review,Review Required
+233259,996.27,40.9725,1,0.6793668122569945,67.9367,1,High,Priority 2,Prioritized manual review,Review Required
+124177,1.0,21.445,1,0.6782516256679556,67.8252,1,High,Priority 2,Prioritized manual review,Review Required
+191268,7.18,35.885,1,0.6781780723819321,67.8178,1,High,Priority 2,Prioritized manual review,Review Required
+123302,1.0,21.354444444444443,1,0.6780086233686532,67.8009,1,High,Priority 2,Prioritized manual review,Review Required
+245348,2.47,42.419444444444444,1,0.6778735135913101,67.7874,1,High,Priority 2,Prioritized manual review,Review Required
+542,0.0,0.11277777777777778,1,0.6697227508742509,66.9723,1,High,Priority 2,Prioritized manual review,Review Required
+239502,237.26,41.70527777777778,1,0.6690863498266278,66.9086,1,High,Priority 2,Prioritized manual review,Review Required
+272522,12.31,45.87,1,0.6680543673006031,66.8054,1,High,Priority 2,Prioritized manual review,Review Required
+245557,357.95,42.445,1,0.6652472959229023,66.5247,1,High,Priority 2,Prioritized manual review,Review Required
+238467,17.39,41.57666666666667,1,0.6649320940385702,66.4932,1,High,Priority 2,Prioritized manual review,Review Required
+254396,7.59,43.53055555555556,1,0.6570060861786967,65.7006,1,High,Priority 2,Prioritized manual review,Review Required
+128480,60.0,21.868055555555557,1,0.6498051082210797,64.9805,1,High,Priority 2,Prioritized manual review,Review Required
+95535,31.91,18.155,1,0.6487211112434267,64.8721,1,High,Priority 2,Prioritized manual review,Review Required
+20199,104.81,8.57,1,0.6474117072514991,64.7412,1,High,Priority 2,Prioritized manual review,Review Required
+263081,1.0,44.66416666666667,1,0.6469952620341298,64.6995,1,High,Priority 2,Prioritized manual review,Review Required
+149774,1.0,25.52722222222222,0,0.6394969210040298,63.9497,1,High,Priority 2,Prioritized manual review,Review Required
+124088,1.0,21.43638888888889,1,0.6386925615373023,63.8693,1,High,Priority 2,Prioritized manual review,Review Required
+151197,571.48,26.375555555555554,1,0.6386106721082139,63.8611,1,High,Priority 2,Prioritized manual review,Review Required
+58423,208.58,13.438888888888888,1,0.6384989356177737,63.8499,1,High,Priority 2,Prioritized manual review,Review Required
+74795,311.91,15.488888888888889,1,0.6382962481753467,63.8296,1,High,Priority 2,Prioritized manual review,Review Required
+10498,3.79,4.783333333333333,1,0.6375180470281512,63.7518,1,High,Priority 2,Prioritized manual review,Review Required
+281675,42.53,47.318888888888885,1,0.6353901420686369,63.539,1,High,Priority 2,Prioritized manual review,Review Required
+204080,108.51,37.528333333333336,1,0.6345215920980444,63.4522,1,High,Priority 2,Prioritized manual review,Review Required
+144755,323.77,23.993333333333332,1,0.6282108702602552,62.8211,1,High,Priority 2,Prioritized manual review,Review Required
+14105,3.12,6.970833333333333,1,0.627963563810503,62.7964,1,High,Priority 2,Prioritized manual review,Review Required
+197587,480.72,36.690555555555555,1,0.6273632002006898,62.7363,1,High,Priority 2,Prioritized manual review,Review Required
+10499,3.93,4.786111111111111,1,0.6273106040515005,62.7311,1,High,Priority 2,Prioritized manual review,Review Required
+624,529.0,0.13111111111111112,1,0.6263034707827844,62.6303,1,High,Priority 2,Prioritized manual review,Review Required
+142558,354.33,23.5525,1,0.6260632271559305,62.6063,1,High,Priority 2,Prioritized manual review,Review Required
+55402,1.0,13.034722222222221,1,0.6245361931750746,62.4536,1,High,Priority 2,Prioritized manual review,Review Required
+151104,33.76,26.28472222222222,1,0.6182345758294321,61.8235,1,High,Priority 2,Prioritized manual review,Review Required
+157586,1.0,30.579722222222223,1,0.6181396930469274,61.814,1,High,Priority 2,Prioritized manual review,Review Required
+222420,0.0,39.71138888888889,1,0.6166613826146845,61.6661,1,High,Priority 2,Prioritized manual review,Review Required
+27363,1.52,9.589166666666667,1,0.6087264342941741,60.8726,1,High,Priority 2,Prioritized manual review,Review Required
+91672,290.18,17.660555555555554,1,0.6072348617437164,60.7235,1,High,Priority 2,Prioritized manual review,Review Required
+124037,129.0,21.43166666666667,1,0.6065093112156879,60.6509,1,High,Priority 2,Prioritized manual review,Review Required
+254345,187.11,43.52361111111111,1,0.606098913367053,60.6099,1,High,Priority 2,Prioritized manual review,Review Required
+147606,9.21,24.649166666666666,1,0.6060480749176903,60.6048,1,High,Priority 2,Prioritized manual review,Review Required
+219026,4.49,39.32361111111111,1,0.6049193753830298,60.4919,1,High,Priority 2,Prioritized manual review,Review Required
+234706,0.0,41.13166666666667,1,0.5990265973481201,59.9027,1,High,Priority 2,Prioritized manual review,Review Required
+57249,7.58,13.285,1,0.5961329127260375,59.6133,1,High,Priority 2,Prioritized manual review,Review Required
+118309,30.14,20.8425,1,0.5921564779059408,59.2156,1,High,Priority 2,Prioritized manual review,Review Required
+41944,0.76,11.358888888888888,1,0.5895457934982669,58.9546,1,High,Priority 2,Prioritized manual review,Review Required
+28977,2.69,9.794722222222223,0,0.5895090868194626,58.9509,1,High,Priority 2,Prioritized manual review,Review Required
+215954,0.77,38.97027777777778,1,0.5879598841172105,58.796,1,High,Priority 2,Prioritized manual review,Review Required
+102783,19.59,18.988055555555555,1,0.5873344484831668,58.7334,1,High,Priority 2,Prioritized manual review,Review Required
+18473,0.68,8.203055555555556,1,0.5793245094055058,57.9325,1,High,Priority 2,Prioritized manual review,Review Required
+219893,0.76,39.423611111111114,1,0.5774859668589004,57.7486,1,High,Priority 2,Prioritized manual review,Review Required
+157919,635.1,30.726944444444445,1,0.5692832009798522,56.9283,1,High,Priority 2,Prioritized manual review,Review Required
+149146,6.99,25.18777777777778,1,0.5689004311843235,56.89,1,High,Priority 2,Prioritized manual review,Review Required
+79875,5.09,16.171388888888888,1,0.5656630975053549,56.5663,1,High,Priority 2,Prioritized manual review,Review Required
+114903,8.99,20.463055555555556,0,0.5596692184224089,55.9669,1,High,Priority 2,Prioritized manual review,Review Required
+176050,2125.87,34.05777777777778,1,0.5586793028580374,55.8679,1,High,Priority 2,Prioritized manual review,Review Required
+276072,19.95,46.35638888888889,1,0.5572542486743091,55.7254,1,High,Priority 2,Prioritized manual review,Review Required
+146791,829.41,24.411944444444444,1,0.5571758053308653,55.7176,1,High,Priority 2,Prioritized manual review,Review Required
+43282,1.0,11.512222222222222,0,0.5497501307514007,54.975,1,High,Priority 2,Prioritized manual review,Review Required
+61967,1.0,13.9075,0,0.5495202399888433,54.952,1,High,Priority 2,Prioritized manual review,Review Required
+190264,0.76,35.76638888888889,0,0.5396290222891408,53.9629,1,High,Priority 2,Prioritized manual review,Review Required
+17593,89.99,8.005,0,0.5392552370338953,53.9255,1,High,Priority 2,Prioritized manual review,Review Required
+213093,22.47,38.64083333333333,1,0.5384812571688142,53.8481,1,High,Priority 2,Prioritized manual review,Review Required
+150602,1.0,26.039444444444445,1,0.5296465112216523,52.9647,1,High,Priority 2,Prioritized manual review,Review Required
+43419,1.0,11.528055555555556,0,0.5295375182605853,52.9538,1,High,Priority 2,Prioritized manual review,Review Required
+275993,634.3,46.341944444444444,1,0.5292233036632239,52.9223,1,High,Priority 2,Prioritized manual review,Review Required
+191075,720.8,35.859722222222224,1,0.5291711238854286,52.9171,1,High,Priority 2,Prioritized manual review,Review Required
+214776,0.69,38.83777777777778,1,0.5093801206034194,50.938,1,High,Priority 2,Prioritized manual review,Review Required
+17323,89.99,7.951666666666667,0,0.49934831231341825,49.9348,1,High,Priority 2,Prioritized manual review,Review Required
+164956,119.99,32.530277777777776,0,0.4894518860157166,48.9452,1,High,Priority 2,Prioritized manual review,Review Required
+149601,261.22,25.43166666666667,1,0.4697176344467662,46.9718,1,High,Priority 2,Prioritized manual review,Review Required
+33277,12.31,10.324166666666667,1,0.4696901428927239,46.969,1,High,Priority 2,Prioritized manual review,Review Required
+6972,1809.68,2.517777777777778,1,0.4696007009983349,46.9601,1,High,Priority 2,Prioritized manual review,Review Required
+10621,89.99,4.941388888888889,0,0.4597136363724878,45.9714,1,High,Priority 2,Prioritized manual review,Review Required
+48095,24.9,12.081666666666667,1,0.42985791061297735,42.9858,1,High,Priority 2,Prioritized manual review,Review Required
